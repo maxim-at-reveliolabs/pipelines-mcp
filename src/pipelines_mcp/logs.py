@@ -313,7 +313,7 @@ async def fetch_logs(
     ).encode("utf-8")
     try:
         response = await client.post(
-            "/fluentd.iip-dev-*,fluentd.gp0.general-*/_search",
+            "/fluentd.iip-dev-*,fluentd.gp0.general-*,pipelines-fluentd.iip-dev-*/_search",
             content=content,
             headers=_ES_CONTENT_HEADERS,
         )
